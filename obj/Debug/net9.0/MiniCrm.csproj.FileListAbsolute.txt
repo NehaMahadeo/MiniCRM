@@ -1,0 +1,14 @@
+C:\Users\neha.mahadeo\MiniCrm\bin\Debug\net9.0\MiniCrm.exe
+C:\Users\neha.mahadeo\MiniCrm\bin\Debug\net9.0\MiniCrm.deps.json
+C:\Users\neha.mahadeo\MiniCrm\bin\Debug\net9.0\MiniCrm.runtimeconfig.json
+C:\Users\neha.mahadeo\MiniCrm\bin\Debug\net9.0\MiniCrm.dll
+C:\Users\neha.mahadeo\MiniCrm\bin\Debug\net9.0\MiniCrm.pdb
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.AssemblyInfoInputs.cache
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.AssemblyInfo.cs
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.csproj.CoreCompileInputs.cache
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.dll
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\refint\MiniCrm.dll
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.pdb
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\MiniCrm.genruntimeconfig.cache
+C:\Users\neha.mahadeo\MiniCrm\obj\Debug\net9.0\ref\MiniCrm.dll

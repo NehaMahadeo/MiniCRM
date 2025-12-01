@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\neha.mahadeo\\MiniCrm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|c:\\users\\neha.mahadeo\\minicrm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|c:\\users\\neha.mahadeo\\minicrm\\services\\opportunityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|solutionrelative:services\\opportunityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|c:\\users\\neha.mahadeo\\minicrm\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|solutionrelative:services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|c:\\users\\neha.mahadeo\\minicrm\\models\\opportunitystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|solutionrelative:models\\opportunitystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|c:\\users\\neha.mahadeo\\minicrm\\services\\interfaces\\iopportunityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0FADD5-EE6F-0528-C97D-AA9BC531E2F3}|MiniCrm.csproj|solutionrelative:services\\interfaces\\iopportunityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OpportunityStatus.cs",
+              "DocumentMoniker": "C:\\Users\\neha.mahadeo\\MiniCrm\\Models\\OpportunityStatus.cs",
+              "RelativeDocumentMoniker": "Models\\OpportunityStatus.cs",
+              "ToolTip": "C:\\Users\\neha.mahadeo\\MiniCrm\\Models\\OpportunityStatus.cs",
+              "RelativeToolTip": "Models\\OpportunityStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T06:16:35.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOpportunityService.cs",
+              "DocumentMoniker": "C:\\Users\\neha.mahadeo\\MiniCrm\\Services\\Interfaces\\IOpportunityService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IOpportunityService.cs",
+              "ToolTip": "C:\\Users\\neha.mahadeo\\MiniCrm\\Services\\Interfaces\\IOpportunityService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IOpportunityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T06:14:15.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\neha.mahadeo\\MiniCrm\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\neha.mahadeo\\MiniCrm\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAuwBQBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T05:54:14.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OpportunityService.cs",
+              "DocumentMoniker": "C:\\Users\\neha.mahadeo\\MiniCrm\\Services\\OpportunityService.cs",
+              "RelativeDocumentMoniker": "Services\\OpportunityService.cs",
+              "ToolTip": "C:\\Users\\neha.mahadeo\\MiniCrm\\Services\\OpportunityService.cs",
+              "RelativeToolTip": "Services\\OpportunityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T05:52:01.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\neha.mahadeo\\MiniCrm\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\neha.mahadeo\\MiniCrm\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:47:01.167Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
